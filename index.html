@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Luyện câu đúng/sai có giải thích môn Thương mại điện tử: lướt nhanh, luyện giải thích, thi thử." />
+    <meta name="theme-color" content="#4a2fa3" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <title>Luyện đúng/sai Thương mại điện tử</title>
+    <script>
+      (function () {
+        var g = null;
+        try { g = localStorage.getItem("tmdt-giao-dien"); } catch (e) {}
+        if (g !== "toi" && g !== "sang") g = matchMedia("(prefers-color-scheme: dark)").matches ? "toi" : "sang";
+        document.documentElement.dataset.giaoDien = g;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Trang này cần JavaScript để hoạt động.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

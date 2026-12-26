@@ -1,0 +1,2118 @@
+{
+  "phien_ban": "2.0",
+  "mon": "Thương mại điện tử",
+  "ghi_chu": "Câu hỏi dự đoán để luyện tập, không phải đề thi thật.",
+  "thang_diem": {
+    "chi_dung_dap_an": 0.1,
+    "dung_va_giai_thich": 0.5
+  },
+  "muc_do": {
+    "nhan_biet": "Nhận biết",
+    "thong_hieu": "Thông hiểu",
+    "van_dung": "Vận dụng"
+  },
+  "cau_hoi": [
+    {
+      "id": "C1-01",
+      "chuong": 1,
+      "chu_de": "Internet",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "World Wide Web là một trong các dịch vụ của Internet.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Internet là hệ thống mạng toàn cầu",
+        "WWW là dịch vụ chạy trên Internet, giúp trao đổi thông tin đa phương tiện"
+      ],
+      "vi_du": "Email cũng dùng Internet nhưng không phải là WWW",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Internet là hệ thống mạng toàn cầu. WWW là dịch vụ chạy trên Internet, giúp trao đổi thông tin đa phương tiện. Minh họa: Email cũng dùng Internet nhưng không phải là WWW."
+    },
+    {
+      "id": "C1-02",
+      "chuong": 1,
+      "chu_de": "Internet",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Dịch vụ Internet chính thức được cung cấp tại Việt Nam từ năm 2003.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Việt Nam có Internet chính thức từ năm 1997",
+        "Năm 2003 là mốc TMĐT được giảng dạy ở một số trường đại học"
+      ],
+      "vi_du": "Hai mốc 1997 và 2003 rất dễ bị tráo cho nhau",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Việt Nam có Internet chính thức từ năm 1997. Năm 2003 là mốc TMĐT được giảng dạy ở một số trường đại học. Minh họa: Hai mốc 1997 và 2003 rất dễ bị tráo cho nhau."
+    },
+    {
+      "id": "C1-03",
+      "chuong": 1,
+      "chu_de": "Tên miền",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Tên miền .gov dành cho lĩnh vực giáo dục.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        ".gov dành cho cơ quan chính phủ",
+        ".edu mới dành cho giáo dục"
+      ],
+      "vi_du": "Website của trường đại học thường có phần đuôi .edu",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. .gov dành cho cơ quan chính phủ. .edu mới dành cho giáo dục. Minh họa: Website của trường đại học thường có phần đuôi .edu."
+    },
+    {
+      "id": "C1-04",
+      "chuong": 1,
+      "chu_de": "Khái niệm",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "TMĐT còn được gọi là thương mại không giấy tờ.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Tên tiếng Anh là paperless commerce",
+        "Thông tin giao dịch được trao đổi bằng phương tiện điện tử, không cần in ra giấy"
+      ],
+      "vi_du": "Báo giá, đơn hàng, hóa đơn đều gửi qua mạng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Tên tiếng Anh là paperless commerce. Thông tin giao dịch được trao đổi bằng phương tiện điện tử, không cần in ra giấy. Minh họa: Báo giá, đơn hàng, hóa đơn đều gửi qua mạng."
+    },
+    {
+      "id": "C1-05",
+      "chuong": 1,
+      "chu_de": "Khái niệm",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Theo nghĩa rộng, gửi báo giá và bản thiết kế cho đối tác qua email cũng thuộc TMĐT.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Nghĩa rộng là trao đổi thông tin thương mại qua phương tiện điện tử (UNCITRAL)",
+        "Báo giá, bản thiết kế là thông tin thương mại"
+      ],
+      "vi_du": "Nghĩa hẹp thì chỉ tính việc mua bán hàng hóa, dịch vụ",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Nghĩa rộng là trao đổi thông tin thương mại qua phương tiện điện tử (UNCITRAL). Báo giá, bản thiết kế là thông tin thương mại. Minh họa: Nghĩa hẹp thì chỉ tính việc mua bán hàng hóa, dịch vụ."
+    },
+    {
+      "id": "C1-06",
+      "chuong": 1,
+      "chu_de": "Khái niệm",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Hoạt động chỉ được coi là TMĐT khi toàn bộ quy trình đều diễn ra trên mạng.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Chỉ cần tiến hành một phần hoặc toàn bộ quy trình bằng phương tiện điện tử",
+        "Cụm từ làm câu sai là \"toàn bộ\""
+      ],
+      "vi_du": "Đặt hàng online nhưng nhận hàng và trả tiền mặt vẫn là TMĐT",
+      "can_cu": "Điều 3 khoản 1 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Chỉ cần tiến hành một phần hoặc toàn bộ quy trình bằng phương tiện điện tử. Cụm từ làm câu sai là \"toàn bộ\". Căn cứ: Điều 3 khoản 1 Luật Thương mại điện tử 2025. Minh họa: Đặt hàng online nhưng nhận hàng và trả tiền mặt vẫn là TMĐT."
+    },
+    {
+      "id": "C1-07",
+      "chuong": 1,
+      "chu_de": "Đặc điểm",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Giao dịch TMĐT cần tối thiểu ba chủ thể vì phải có bên tạo môi trường cho giao dịch.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Ngoài bên mua và bên bán còn có bên thứ ba",
+        "Bên thứ ba là nhà cung cấp dịch vụ mạng, cơ quan chứng thực"
+      ],
+      "vi_du": "Mua sách trên mạng không thể thiếu nhà cung cấp dịch vụ mạng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Ngoài bên mua và bên bán còn có bên thứ ba. Bên thứ ba là nhà cung cấp dịch vụ mạng, cơ quan chứng thực. Minh họa: Mua sách trên mạng không thể thiếu nhà cung cấp dịch vụ mạng."
+    },
+    {
+      "id": "C1-08",
+      "chuong": 1,
+      "chu_de": "Đặc điểm",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Trong TMĐT, mạng thông tin chỉ là phương tiện trao đổi dữ liệu, còn thị trường nằm ở nơi khác.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Trong TMĐT, hệ thống thông tin chính là thị trường",
+        "Nhận định trên mô tả thương mại truyền thống"
+      ],
+      "vi_du": "Khách tìm, chọn, đặt và trả tiền ngay trên sàn",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Trong TMĐT, hệ thống thông tin chính là thị trường. Nhận định trên mô tả thương mại truyền thống. Minh họa: Khách tìm, chọn, đặt và trả tiền ngay trên sàn."
+    },
+    {
+      "id": "C1-09",
+      "chuong": 1,
+      "chu_de": "Đặc điểm",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Công nghệ thông tin tác động đến TMĐT, còn TMĐT không tác động ngược lại công nghệ thông tin.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Hai bên gắn liền và tác động qua lại",
+        "Nhu cầu của TMĐT thúc đẩy phần mềm, thanh toán và thiết bị phát triển"
+      ],
+      "vi_du": "Mua sắm online tăng khiến công nghệ thanh toán mã QR phát triển",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Hai bên gắn liền và tác động qua lại. Nhu cầu của TMĐT thúc đẩy phần mềm, thanh toán và thiết bị phát triển. Minh họa: Mua sắm online tăng khiến công nghệ thanh toán mã QR phát triển."
+    },
+    {
+      "id": "C1-10",
+      "chuong": 1,
+      "chu_de": "Phát triển",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Thương mại cộng tác khác thương mại giao dịch ở mức độ tích hợp với đối tác bên ngoài.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Thương mại giao dịch nổi bật ở thanh toán điện tử và ký hợp đồng điện tử",
+        "Thương mại cộng tác phối hợp cả nội bộ, nhà cung cấp, khách hàng, ngân hàng"
+      ],
+      "vi_du": "Hệ thống tự báo nhà cung cấp giao thêm khi kho sắp hết",
+      "can_cu": null,
+      "nguon": "giao_trinh",
+      "giai_thich_mau": "Đúng. Thương mại giao dịch nổi bật ở thanh toán điện tử và ký hợp đồng điện tử. Thương mại cộng tác phối hợp cả nội bộ, nhà cung cấp, khách hàng, ngân hàng. Minh họa: Hệ thống tự báo nhà cung cấp giao thêm khi kho sắp hết."
+    },
+    {
+      "id": "C1-11",
+      "chuong": 1,
+      "chu_de": "Lợi ích",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "TMĐT giúp người tiêu dùng dễ mua được giá phù hợp vì so sánh nhiều nhà cung cấp thuận tiện hơn.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Thông tin phong phú, dễ tìm",
+        "So sánh giá nhanh giúp tìm được mức phù hợp"
+      ],
+      "vi_du": "So giá một chiếc tai nghe giữa nhiều gian hàng trong vài phút",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Thông tin phong phú, dễ tìm. So sánh giá nhanh giúp tìm được mức phù hợp. Minh họa: So giá một chiếc tai nghe giữa nhiều gian hàng trong vài phút."
+    },
+    {
+      "id": "C1-12",
+      "chuong": 1,
+      "chu_de": "Lợi ích",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Mọi hàng hóa mua qua TMĐT đều được giao gần như tức thì qua Internet.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Chỉ hàng số hóa được mới giao qua Internet",
+        "Hàng hữu hình vẫn phụ thuộc kho bãi và vận chuyển"
+      ],
+      "vi_du": "Sách điện tử tải về ngay, còn tủ lạnh phải chờ giao",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Chỉ hàng số hóa được mới giao qua Internet. Hàng hữu hình vẫn phụ thuộc kho bãi và vận chuyển. Minh họa: Sách điện tử tải về ngay, còn tủ lạnh phải chờ giao."
+    },
+    {
+      "id": "C1-13",
+      "chuong": 1,
+      "chu_de": "Quan niệm sai lầm",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Có website rồi thì doanh nghiệp không cần các công cụ marketing khác.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đây là quan niệm sai lầm về TMĐT",
+        "Website cần được phối hợp với quảng cáo, mạng xã hội, email"
+      ],
+      "vi_du": "Website không ai biết đến thì không có khách",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Đây là quan niệm sai lầm về TMĐT. Website cần được phối hợp với quảng cáo, mạng xã hội, email. Minh họa: Website không ai biết đến thì không có khách."
+    },
+    {
+      "id": "C1-14",
+      "chuong": 1,
+      "chu_de": "Mô hình",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Nam là sinh viên, đăng bán lại chiếc laptop cũ của mình trên Shopee cho một bạn khác. Đây là giao dịch B2C vì Shopee là doanh nghiệp.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đây là C2C vì người bán và người mua đều là cá nhân",
+        "Xác định mô hình theo ai bán cho ai, sàn chỉ là trung gian"
+      ],
+      "vi_du": "Nếu gian hàng chính hãng của Dell bán cho Nam thì mới là B2C",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Đây là C2C vì người bán và người mua đều là cá nhân. Xác định mô hình theo ai bán cho ai, sàn chỉ là trung gian. Minh họa: Nếu gian hàng chính hãng của Dell bán cho Nam thì mới là B2C."
+    },
+    {
+      "id": "C1-15",
+      "chuong": 1,
+      "chu_de": "Mô hình",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Một xưởng gỗ ở Quy Nhơn bán 500 bộ bàn ghế cho công ty nhập khẩu Đức qua Alibaba.com. Đây là giao dịch B2B.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Cả bên bán và bên mua đều là doanh nghiệp",
+        "Alibaba.com là sàn B2B trung gian"
+      ],
+      "vi_du": "Nếu xưởng bán một bộ cho một gia đình thì là B2C",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Cả bên bán và bên mua đều là doanh nghiệp. Alibaba.com là sàn B2B trung gian. Minh họa: Nếu xưởng bán một bộ cho một gia đình thì là B2C."
+    },
+    {
+      "id": "C1-16",
+      "chuong": 1,
+      "chu_de": "Mô hình",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Người dân nộp thuế cá nhân qua ứng dụng của cơ quan thuế. Theo cách phân loại trong bài giảng, đây là C2G.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Bên thực hiện là người dân (C), bên nhận là cơ quan nhà nước (G)",
+        "Bài giảng lấy đóng thuế làm ví dụ cho C2G"
+      ],
+      "vi_du": "Chiều ngược lại, nhà nước cung cấp dịch vụ công cho dân là G2C",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Bên thực hiện là người dân (C), bên nhận là cơ quan nhà nước (G). Bài giảng lấy đóng thuế làm ví dụ cho C2G. Minh họa: Chiều ngược lại, nhà nước cung cấp dịch vụ công cho dân là G2C."
+    },
+    {
+      "id": "C1-17",
+      "chuong": 1,
+      "chu_de": "Khái niệm",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Chị Hà đặt bánh kem trên website rồi trả tiền mặt khi nhận bánh. Giao dịch này không phải TMĐT vì không thanh toán điện tử.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "TMĐT có thể chỉ thực hiện một phần quy trình bằng phương tiện điện tử",
+        "Việc đặt hàng đã diễn ra trên mạng"
+      ],
+      "vi_du": "COD vẫn rất phổ biến trong TMĐT Việt Nam",
+      "can_cu": "Điều 3 khoản 1 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. TMĐT có thể chỉ thực hiện một phần quy trình bằng phương tiện điện tử. Việc đặt hàng đã diễn ra trên mạng. Căn cứ: Điều 3 khoản 1 Luật Thương mại điện tử 2025. Minh họa: COD vẫn rất phổ biến trong TMĐT Việt Nam."
+    },
+    {
+      "id": "C1-18",
+      "chuong": 1,
+      "chu_de": "Quan niệm sai lầm",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Một quán cà phê có website rất đẹp nhưng vắng khách truy cập. Cách xử lý đúng nhất là thiết kế lại cho đẹp hơn nữa.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Website đẹp không tự mang lại khách",
+        "Vấn đề nằm ở khâu quảng bá và nội dung thuyết phục"
+      ],
+      "vi_du": "Nên đưa quán lên Google Maps, TikTok và dẫn link về website",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Website đẹp không tự mang lại khách. Vấn đề nằm ở khâu quảng bá và nội dung thuyết phục. Minh họa: Nên đưa quán lên Google Maps, TikTok và dẫn link về website."
+    },
+    {
+      "id": "C1-19",
+      "chuong": 1,
+      "chu_de": "Quan niệm sai lầm",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Một cửa hàng sao chép nguyên mô hình của Tiki với hy vọng thành công tương tự. Cách làm này bỏ qua yếu tố tạo nét đặc trưng riêng.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Áp dụng rập khuôn là quan niệm sai lầm",
+        "Chìa khóa thành công là tạo sự khác biệt"
+      ],
+      "vi_du": "Cửa hàng nhỏ nên tập trung vào đặc sản địa phương thay vì bán mọi thứ",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Áp dụng rập khuôn là quan niệm sai lầm. Chìa khóa thành công là tạo sự khác biệt. Minh họa: Cửa hàng nhỏ nên tập trung vào đặc sản địa phương thay vì bán mọi thứ."
+    },
+    {
+      "id": "C1-20",
+      "chuong": 1,
+      "chu_de": "Phát triển",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Công ty A chỉ có website giới thiệu sản phẩm, khách muốn mua phải gọi điện và trả tiền mặt. Công ty đang ở giai đoạn thương mại giao dịch.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đây là thương mại thông tin",
+        "Thương mại giao dịch phải có thanh toán điện tử, ký kết hợp đồng điện tử"
+      ],
+      "vi_du": "Khi thêm giỏ hàng và thanh toán online, công ty mới lên giai đoạn hai",
+      "can_cu": null,
+      "nguon": "giao_trinh",
+      "giai_thich_mau": "Sai. Đây là thương mại thông tin. Thương mại giao dịch phải có thanh toán điện tử, ký kết hợp đồng điện tử. Minh họa: Khi thêm giỏ hàng và thanh toán online, công ty mới lên giai đoạn hai."
+    },
+    {
+      "id": "C2-01",
+      "chuong": 2,
+      "chu_de": "Thông điệp dữ liệu",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Thư điện tử và chứng từ điện tử là các hình thức thể hiện của thông điệp dữ liệu.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Thông điệp dữ liệu là thông tin được tạo, gửi, nhận, lưu trữ bằng phương tiện điện tử",
+        "Luật liệt kê cả thư điện tử, chứng từ điện tử, hợp đồng điện tử"
+      ],
+      "vi_du": "Email chốt đơn hàng",
+      "can_cu": "Điều 3 khoản 4, Điều 7 khoản 1 Luật Giao dịch điện tử 2023",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Thông điệp dữ liệu là thông tin được tạo, gửi, nhận, lưu trữ bằng phương tiện điện tử. Luật liệt kê cả thư điện tử, chứng từ điện tử, hợp đồng điện tử. Căn cứ: Điều 3 khoản 4, Điều 7 khoản 1 Luật Giao dịch điện tử 2023. Minh họa: Email chốt đơn hàng."
+    },
+    {
+      "id": "C2-02",
+      "chuong": 2,
+      "chu_de": "Chữ ký",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Chữ ký số là một dạng của chữ ký điện tử.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Chữ ký điện tử là khái niệm rộng",
+        "Chữ ký số dùng thuật toán khóa không đối xứng"
+      ],
+      "vi_du": "Mọi chữ ký số đều là chữ ký điện tử, chiều ngược lại thì không",
+      "can_cu": "Điều 3 khoản 11, 12 Luật Giao dịch điện tử 2023",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Chữ ký điện tử là khái niệm rộng. Chữ ký số dùng thuật toán khóa không đối xứng. Căn cứ: Điều 3 khoản 11, 12 Luật Giao dịch điện tử 2023. Minh họa: Mọi chữ ký số đều là chữ ký điện tử, chiều ngược lại thì không."
+    },
+    {
+      "id": "C2-03",
+      "chuong": 2,
+      "chu_de": "Thanh toán",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Khi quẹt thẻ tín dụng, tiền bị trừ ngay từ tài khoản tiền gửi của chủ thẻ.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Thẻ tín dụng cho vay để chi trước, trả sau",
+        "Thẻ ghi nợ mới trừ ngay tiền có sẵn"
+      ],
+      "vi_du": "Visa Debit trừ tiền ngay, còn thẻ tín dụng gửi sao kê hằng tháng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Thẻ tín dụng cho vay để chi trước, trả sau. Thẻ ghi nợ mới trừ ngay tiền có sẵn. Minh họa: Visa Debit trừ tiền ngay, còn thẻ tín dụng gửi sao kê hằng tháng."
+    },
+    {
+      "id": "C2-04",
+      "chuong": 2,
+      "chu_de": "Văn bản luật",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Luật Giao dịch điện tử số 20/2023/QH15 có hiệu lực từ ngày 01/7/2026.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Luật này có hiệu lực từ 01/7/2024",
+        "Mốc 01/7/2026 là của Luật Thương mại điện tử 2025"
+      ],
+      "vi_du": "Hai mốc này rất dễ bị tráo",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Luật này có hiệu lực từ 01/7/2024. Mốc 01/7/2026 là của Luật Thương mại điện tử 2025. Minh họa: Hai mốc này rất dễ bị tráo."
+    },
+    {
+      "id": "C2-05",
+      "chuong": 2,
+      "chu_de": "Hợp đồng điện tử",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Hợp đồng điện tử bị coi là kém giá trị hơn hợp đồng giấy vì không có bản cứng.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Không bị phủ nhận giá trị pháp lý chỉ vì ở dạng thông điệp dữ liệu",
+        "Có giá trị như văn bản nếu truy cập, sử dụng được để tham chiếu"
+      ],
+      "vi_du": "Hợp đồng dịch vụ Internet đăng ký trên web vẫn ràng buộc hai bên",
+      "can_cu": "Điều 8, Điều 9 Luật Giao dịch điện tử 2023",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Không bị phủ nhận giá trị pháp lý chỉ vì ở dạng thông điệp dữ liệu. Có giá trị như văn bản nếu truy cập, sử dụng được để tham chiếu. Căn cứ: Điều 8, Điều 9 Luật Giao dịch điện tử 2023. Minh họa: Hợp đồng dịch vụ Internet đăng ký trên web vẫn ràng buộc hai bên."
+    },
+    {
+      "id": "C2-06",
+      "chuong": 2,
+      "chu_de": "Hợp đồng điện tử",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Hợp đồng giao kết giữa người mua và hệ thống tự động vẫn có giá trị dù không có nhân viên kiểm tra.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Không bị phủ nhận giá trị chỉ vì không có con người kiểm tra từng hành động",
+        "Đây gọi là hợp đồng tự động"
+      ],
+      "vi_du": "Mua vé xem phim trên ứng dụng lúc nửa đêm",
+      "can_cu": "Điều 34 khoản 1 Luật Giao dịch điện tử 2023; Điều 3 khoản 16 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Không bị phủ nhận giá trị chỉ vì không có con người kiểm tra từng hành động. Đây gọi là hợp đồng tự động. Căn cứ: Điều 34 khoản 1 Luật Giao dịch điện tử 2023; Điều 3 khoản 16 Luật Thương mại điện tử 2025. Minh họa: Mua vé xem phim trên ứng dụng lúc nửa đêm."
+    },
+    {
+      "id": "C2-07",
+      "chuong": 2,
+      "chu_de": "Chữ ký",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Ký số lên hợp đồng chưa đủ để giữ kín nội dung hợp đồng.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Chữ ký số bảo đảm xác thực, toàn vẹn, chống chối bỏ",
+        "Chữ ký số không bảo đảm tính bí mật"
+      ],
+      "vi_du": "Muốn giữ kín phải mã hóa hợp đồng trước khi gửi",
+      "can_cu": "Điều 3 khoản 12 Luật Giao dịch điện tử 2023",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Chữ ký số bảo đảm xác thực, toàn vẹn, chống chối bỏ. Chữ ký số không bảo đảm tính bí mật. Căn cứ: Điều 3 khoản 12 Luật Giao dịch điện tử 2023. Minh họa: Muốn giữ kín phải mã hóa hợp đồng trước khi gửi."
+    },
+    {
+      "id": "C2-08",
+      "chuong": 2,
+      "chu_de": "Chữ ký",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Người nhận dùng khóa bí mật của người gửi để kiểm tra chữ ký số.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Khóa bí mật chỉ người ký giữ và dùng để ký",
+        "Người nhận dùng khóa công khai của người gửi để kiểm tra"
+      ],
+      "vi_du": "Nếu người nhận có khóa bí mật thì họ có thể giả mạo chữ ký",
+      "can_cu": "Điều 3 khoản 12 Luật Giao dịch điện tử 2023",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Khóa bí mật chỉ người ký giữ và dùng để ký. Người nhận dùng khóa công khai của người gửi để kiểm tra. Căn cứ: Điều 3 khoản 12 Luật Giao dịch điện tử 2023. Minh họa: Nếu người nhận có khóa bí mật thì họ có thể giả mạo chữ ký."
+    },
+    {
+      "id": "C2-09",
+      "chuong": 2,
+      "chu_de": "Chữ ký",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Chứng thư số cần thiết vì khóa công khai tự nó không cho biết ai là chủ sở hữu.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Chứng thư ghi thông tin chủ khóa và khóa công khai",
+        "Được cơ quan chứng thực ký xác nhận"
+      ],
+      "vi_du": "Kẻ gian có thể tự tạo khóa rồi nhận là công ty khác",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Chứng thư ghi thông tin chủ khóa và khóa công khai. Được cơ quan chứng thực ký xác nhận. Minh họa: Kẻ gian có thể tự tạo khóa rồi nhận là công ty khác."
+    },
+    {
+      "id": "C2-10",
+      "chuong": 2,
+      "chu_de": "Thông điệp dữ liệu",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Mọi dữ liệu điện tử đều có giá trị chứng cứ như nhau, bất kể được lưu trữ thế nào.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Thông điệp dữ liệu được dùng làm chứng cứ",
+        "Giá trị phụ thuộc độ tin cậy của cách khởi tạo, gửi, nhận, lưu trữ"
+      ],
+      "vi_du": "Nhật ký hệ thống đáng tin hơn ảnh chụp đã cắt ghép",
+      "can_cu": "Điều 11 Luật Giao dịch điện tử 2023",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Thông điệp dữ liệu được dùng làm chứng cứ. Giá trị phụ thuộc độ tin cậy của cách khởi tạo, gửi, nhận, lưu trữ. Căn cứ: Điều 11 Luật Giao dịch điện tử 2023. Minh họa: Nhật ký hệ thống đáng tin hơn ảnh chụp đã cắt ghép."
+    },
+    {
+      "id": "C2-11",
+      "chuong": 2,
+      "chu_de": "Hợp đồng điện tử",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Với hợp đồng hình thành qua thao tác click trên web bán hàng, nội dung được ghép dần theo lựa chọn của người mua.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Nội dung không soạn sẵn toàn bộ mà hình thành trong quá trình giao dịch",
+        "Hệ thống tổng hợp rồi hiển thị để người mua xác nhận"
+      ],
+      "vi_du": "Chọn sách, địa chỉ, cách giao, cách trả tiền trên Amazon",
+      "can_cu": null,
+      "nguon": "giao_trinh",
+      "giai_thich_mau": "Đúng. Nội dung không soạn sẵn toàn bộ mà hình thành trong quá trình giao dịch. Hệ thống tổng hợp rồi hiển thị để người mua xác nhận. Minh họa: Chọn sách, địa chỉ, cách giao, cách trả tiền trên Amazon."
+    },
+    {
+      "id": "C2-12",
+      "chuong": 2,
+      "chu_de": "Chữ ký",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Vân tay và mật khẩu không thể dùng để tạo chữ ký điện tử.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Có nhiều cách tạo: mật khẩu, vân tay, giọng nói, công nghệ khóa công khai",
+        "Miễn là xác nhận được chủ thể ký và sự chấp thuận của họ"
+      ],
+      "vi_du": "Xác nhận chuyển tiền bằng vân tay trên điện thoại",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Có nhiều cách tạo: mật khẩu, vân tay, giọng nói, công nghệ khóa công khai. Miễn là xác nhận được chủ thể ký và sự chấp thuận của họ. Minh họa: Xác nhận chuyển tiền bằng vân tay trên điện thoại."
+    },
+    {
+      "id": "C2-13",
+      "chuong": 2,
+      "chu_de": "Thanh toán",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Ví điện tử góp phần giảm tiền mặt lưu thông và giúp người bán bán hàng trực tuyến hiệu quả hơn.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Lợi ích cho xã hội: giảm lượng tiền mặt",
+        "Lợi ích cho người bán và người mua: thanh toán nhanh, thuận tiện"
+      ],
+      "vi_du": "Quán nước nhận tiền qua MoMo",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Lợi ích cho xã hội: giảm lượng tiền mặt. Lợi ích cho người bán và người mua: thanh toán nhanh, thuận tiện. Minh họa: Quán nước nhận tiền qua MoMo."
+    },
+    {
+      "id": "C2-14",
+      "chuong": 2,
+      "chu_de": "Hợp đồng qua email",
+      "muc_do": "van_dung",
+      "nhan_dinh": "A chào bán 100 áo giá 200.000 đồng/áo. B trả lời: \"Đồng ý mua, nhưng giá 180.000 đồng\". Hợp đồng có hiệu lực ngay khi A nhận email của B.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "B đã thay đổi điều khoản về giá nên chưa phải chấp nhận toàn bộ",
+        "A phải xác nhận lại thì hợp đồng mới hình thành"
+      ],
+      "vi_du": "Email của B được xem như một đề nghị mới",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. B đã thay đổi điều khoản về giá nên chưa phải chấp nhận toàn bộ. A phải xác nhận lại thì hợp đồng mới hình thành. Minh họa: Email của B được xem như một đề nghị mới."
+    },
+    {
+      "id": "C2-15",
+      "chuong": 2,
+      "chu_de": "Hợp đồng qua email",
+      "muc_do": "van_dung",
+      "nhan_dinh": "B trả lời email chấp nhận đúng toàn bộ đề nghị của A, hai bên không thỏa thuận gì thêm về xác nhận. Khi email đến hệ thống của A, hợp đồng có hiệu lực dù A chưa trả lời lại.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Chấp nhận toàn bộ thì không cần A xác nhận lại",
+        "Mốc hiệu lực là khi email chấp nhận đến hệ thống của A"
+      ],
+      "vi_du": "A không thể viện lý do chưa đọc email để từ chối giao hàng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Chấp nhận toàn bộ thì không cần A xác nhận lại. Mốc hiệu lực là khi email chấp nhận đến hệ thống của A. Minh họa: A không thể viện lý do chưa đọc email để từ chối giao hàng."
+    },
+    {
+      "id": "C2-16",
+      "chuong": 2,
+      "chu_de": "Hợp đồng điện tử",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Công ty Y đã bấm \"Chấp nhận\" điều khoản không hoàn tiền. Vì vậy, dù chỉ nhận được 400GB thay vì 500GB như cam kết, Y không còn quyền yêu cầu gì.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Hợp đồng có hiệu lực với cả hai bên, bên bán cũng phải giao đủ 500GB",
+        "Điều khoản không hoàn tiền không xóa bỏ lỗi của bên cung cấp"
+      ],
+      "vi_du": "Y có thể yêu cầu bổ sung dung lượng, giảm phí hoặc chấm dứt và hoàn phần chưa dùng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Hợp đồng có hiệu lực với cả hai bên, bên bán cũng phải giao đủ 500GB. Điều khoản không hoàn tiền không xóa bỏ lỗi của bên cung cấp. Minh họa: Y có thể yêu cầu bổ sung dung lượng, giảm phí hoặc chấm dứt và hoàn phần chưa dùng."
+    },
+    {
+      "id": "C2-17",
+      "chuong": 2,
+      "chu_de": "Chữ ký",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Sau khi hai bên ký số, một nhân viên lén sửa giá trong hợp đồng. Việc kiểm tra chữ ký số có thể phát hiện sửa đổi này.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Mọi thay đổi sau thời điểm ký đều có thể bị phát hiện",
+        "Hai bản rút gọn khi so sánh sẽ không khớp"
+      ],
+      "vi_du": "Đây chính là tính toàn vẹn của chữ ký số",
+      "can_cu": "Điều 22 khoản 3 Luật Giao dịch điện tử 2023",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Mọi thay đổi sau thời điểm ký đều có thể bị phát hiện. Hai bản rút gọn khi so sánh sẽ không khớp. Căn cứ: Điều 22 khoản 3 Luật Giao dịch điện tử 2023. Minh họa: Đây chính là tính toàn vẹn của chữ ký số."
+    },
+    {
+      "id": "C2-18",
+      "chuong": 2,
+      "chu_de": "Thanh toán",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Minh đăng ảnh hai mặt thẻ Visa Debit lên mạng nhưng chưa lộ mã PIN. Kẻ gian không thể dùng thẻ này để mua hàng trực tuyến.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Mua hàng trên mạng có thể chỉ cần số thẻ, ngày hết hạn, mã bảo mật in trên thẻ",
+        "PIN chủ yếu dùng khi rút tiền hoặc quẹt thẻ"
+      ],
+      "vi_du": "Minh cần khóa thẻ ngay và bật xác thực OTP",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Mua hàng trên mạng có thể chỉ cần số thẻ, ngày hết hạn, mã bảo mật in trên thẻ. PIN chủ yếu dùng khi rút tiền hoặc quẹt thẻ. Minh họa: Minh cần khóa thẻ ngay và bật xác thực OTP."
+    },
+    {
+      "id": "C2-19",
+      "chuong": 2,
+      "chu_de": "Chứng cứ",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Khách T lưu ảnh thể lệ hoàn tiền, biên lai ví điện tử và tin nhắn với tổng đài. Các dữ liệu này có thể dùng làm chứng cứ khi đòi sàn hoàn tiền.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Thông điệp dữ liệu được dùng làm chứng cứ",
+        "Cần đủ mã đơn, thời gian, nguồn để tăng độ tin cậy"
+      ],
+      "vi_du": "Tình huống Công ty Z trên lớp",
+      "can_cu": "Điều 11 Luật Giao dịch điện tử 2023",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Thông điệp dữ liệu được dùng làm chứng cứ. Cần đủ mã đơn, thời gian, nguồn để tăng độ tin cậy. Căn cứ: Điều 11 Luật Giao dịch điện tử 2023. Minh họa: Tình huống Công ty Z trên lớp."
+    },
+    {
+      "id": "C2-20",
+      "chuong": 2,
+      "chu_de": "Hợp đồng tự động",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Một hãng niêm yết nhầm giá máy ảnh từ 329 xuống 100 bảng, hàng nghìn khách đã đặt mua. Hãng có thể bỏ qua mọi đơn chỉ với lý do đơn do máy tự xác nhận, không có nhân viên duyệt.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Giao kết qua hệ thống tự động không bị phủ nhận chỉ vì thiếu người kiểm tra",
+        "Hãng phải thương lượng với khách hoặc thực hiện đơn, đối mặt với rủi ro kiện tụng"
+      ],
+      "vi_du": "Vụ Kodak ở Anh, thiệt hại ước tính khoảng 2 triệu USD",
+      "can_cu": "Điều 34 khoản 1 Luật Giao dịch điện tử 2023",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Giao kết qua hệ thống tự động không bị phủ nhận chỉ vì thiếu người kiểm tra. Hãng phải thương lượng với khách hoặc thực hiện đơn, đối mặt với rủi ro kiện tụng. Căn cứ: Điều 34 khoản 1 Luật Giao dịch điện tử 2023. Minh họa: Vụ Kodak ở Anh, thiệt hại ước tính khoảng 2 triệu USD."
+    },
+    {
+      "id": "C3-01",
+      "chuong": 3,
+      "chu_de": "Khái niệm",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Theo Philip Kotler, marketing điện tử lập kế hoạch về 4P dựa trên phương tiện điện tử và Internet.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "4P gồm sản phẩm, giá, phân phối, xúc tiến",
+        "Nhằm đáp ứng nhu cầu của tổ chức và cá nhân"
+      ],
+      "vi_du": "Cửa hàng lên kế hoạch giá và khuyến mãi cho kênh online",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. 4P gồm sản phẩm, giá, phân phối, xúc tiến. Nhằm đáp ứng nhu cầu của tổ chức và cá nhân. Minh họa: Cửa hàng lên kế hoạch giá và khuyến mãi cho kênh online."
+    },
+    {
+      "id": "C3-02",
+      "chuong": 3,
+      "chu_de": "7C",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Trong 7C, Context đánh giá khả năng thanh toán và giao nhận của website.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Context là bối cảnh, giao diện: bố cục, màu sắc, tốc độ",
+        "Thanh toán, giao nhận thuộc Commerce"
+      ],
+      "vi_du": "Website tải chậm, khó nhìn là yếu về Context",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Context là bối cảnh, giao diện: bố cục, màu sắc, tốc độ. Thanh toán, giao nhận thuộc Commerce. Minh họa: Website tải chậm, khó nhìn là yếu về Context."
+    },
+    {
+      "id": "C3-03",
+      "chuong": 3,
+      "chu_de": "Phân đoạn",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Theo hành vi trên mạng, khách hàng gồm ba nhóm chính: người xem, người mua và người tìm hiểu.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Tên tiếng Anh là viewers, shoppers, seekers",
+        "Đây là tiêu chí bổ sung trong e-marketing"
+      ],
+      "vi_du": "Người đọc bài so sánh điện thoại là seekers",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Tên tiếng Anh là viewers, shoppers, seekers. Đây là tiêu chí bổ sung trong e-marketing. Minh họa: Người đọc bài so sánh điện thoại là seekers."
+    },
+    {
+      "id": "C3-04",
+      "chuong": 3,
+      "chu_de": "Phân đoạn",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Tuổi tác, giới tính và thu nhập là các biến thuộc tiêu thức tâm lý.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đó là tiêu thức nhân khẩu học",
+        "Tâm lý gồm lối sống, cá tính, tầng lớp xã hội"
+      ],
+      "vi_du": "Nữ 25-35 tuổi là nhân khẩu học, thích sống xanh là tâm lý",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Đó là tiêu thức nhân khẩu học. Tâm lý gồm lối sống, cá tính, tầng lớp xã hội. Minh họa: Nữ 25-35 tuổi là nhân khẩu học, thích sống xanh là tâm lý."
+    },
+    {
+      "id": "C3-05",
+      "chuong": 3,
+      "chu_de": "Khái quát",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Marketing điện tử thay đổi phương tiện và môi trường, nhưng vẫn giữ mục tiêu đáp ứng nhu cầu khách hàng.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Giống marketing truyền thống ở mục tiêu",
+        "Khác ở môi trường Internet và phương tiện điện tử"
+      ],
+      "vi_du": "Tờ rơi hay video TikTok đều để khách biết và mua",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Giống marketing truyền thống ở mục tiêu. Khác ở môi trường Internet và phương tiện điện tử. Minh họa: Tờ rơi hay video TikTok đều để khách biết và mua."
+    },
+    {
+      "id": "C3-06",
+      "chuong": 3,
+      "chu_de": "7C",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Một website cho khách nhắn tin với cửa hàng nhưng không cho khách đánh giá sản phẩm là mạnh về Community.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Nhắn tin với cửa hàng thuộc Communication",
+        "Community cần khách tương tác với khách qua đánh giá, bình luận"
+      ],
+      "vi_du": "Thêm mục nhận xét của người mua để cải thiện Community",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Nhắn tin với cửa hàng thuộc Communication. Community cần khách tương tác với khách qua đánh giá, bình luận. Minh họa: Thêm mục nhận xét của người mua để cải thiện Community."
+    },
+    {
+      "id": "C3-07",
+      "chuong": 3,
+      "chu_de": "Phân đoạn",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Nghiên cứu hành vi khách hàng là cơ sở để phân đoạn thị trường.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Phải biết nhu cầu, thói quen thì mới chia nhóm được",
+        "Mỗi đoạn cần chương trình marketing riêng"
+      ],
+      "vi_du": "Thấy nhóm khách mua quà dịp lễ thì tạo combo quà tặng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Phải biết nhu cầu, thói quen thì mới chia nhóm được. Mỗi đoạn cần chương trình marketing riêng. Minh họa: Thấy nhóm khách mua quà dịp lễ thì tạo combo quà tặng."
+    },
+    {
+      "id": "C3-08",
+      "chuong": 3,
+      "chu_de": "Xúc tiến",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Quảng cáo tìm kiếm phù hợp để tiếp cận người đã có nhu cầu vì nó hiện theo từ khóa họ gõ.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Quảng cáo xuất hiện khi từ khóa trùng với từ khóa đã đăng ký",
+        "Người tìm kiếm thường đã có nhu cầu"
+      ],
+      "vi_du": "Gõ \"khách sạn Quy Nhơn\" sẽ thấy quảng cáo khách sạn",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Quảng cáo xuất hiện khi từ khóa trùng với từ khóa đã đăng ký. Người tìm kiếm thường đã có nhu cầu. Minh họa: Gõ \"khách sạn Quy Nhơn\" sẽ thấy quảng cáo khách sạn."
+    },
+    {
+      "id": "C3-09",
+      "chuong": 3,
+      "chu_de": "Nghiên cứu thị trường",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Muốn nghiên cứu thị trường qua mạng, doanh nghiệp chỉ có thể dùng bảng hỏi trực tuyến.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Còn có phỏng vấn nhóm qua video, hỏi chuyên gia, phản hồi",
+        "Phần mềm theo dõi quá trình duyệt web cũng cho dữ liệu"
+      ],
+      "vi_du": "Xem khách dừng lâu ở trang nào",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Còn có phỏng vấn nhóm qua video, hỏi chuyên gia, phản hồi. Phần mềm theo dõi quá trình duyệt web cũng cho dữ liệu. Minh họa: Xem khách dừng lâu ở trang nào."
+    },
+    {
+      "id": "C3-10",
+      "chuong": 3,
+      "chu_de": "Định giá",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Định giá biến đổi nghĩa là mọi khách hàng đều trả cùng một mức giá.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đó là định giá cố định",
+        "Định giá biến đổi đưa ra mức giá khác nhau theo khách hàng, thời điểm"
+      ],
+      "vi_du": "Vé máy bay đặt sớm rẻ hơn đặt sát ngày",
+      "can_cu": null,
+      "nguon": "giao_trinh",
+      "giai_thich_mau": "Sai. Đó là định giá cố định. Định giá biến đổi đưa ra mức giá khác nhau theo khách hàng, thời điểm. Minh họa: Vé máy bay đặt sớm rẻ hơn đặt sát ngày."
+    },
+    {
+      "id": "C3-11",
+      "chuong": 3,
+      "chu_de": "Hành vi khách hàng",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Dữ liệu mặt hàng được xem nhiều nhưng ít được mua giúp doanh nghiệp tìm ra điểm cản trở việc mua.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Đây là một nội dung của phân tích hành vi khách hàng qua mạng",
+        "Nguyên nhân có thể là giá, mô tả, đánh giá hoặc phí giao"
+      ],
+      "vi_du": "Áo được xem nhiều nhưng thiếu bảng size nên khách không mua",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Đây là một nội dung của phân tích hành vi khách hàng qua mạng. Nguyên nhân có thể là giá, mô tả, đánh giá hoặc phí giao. Minh họa: Áo được xem nhiều nhưng thiếu bảng size nên khách không mua."
+    },
+    {
+      "id": "C3-12",
+      "chuong": 3,
+      "chu_de": "Hành trình khách hàng",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Email phù hợp nhất để tiếp cận người chưa từng biết đến thương hiệu.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Email cần có sẵn dữ liệu khách nên hợp với chăm sóc sau mua",
+        "Giai đoạn nhận biết hợp với video ngắn, mạng xã hội"
+      ],
+      "vi_du": "Gửi mã ưu đãi cho khách đã mua lần trước",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Email cần có sẵn dữ liệu khách nên hợp với chăm sóc sau mua. Giai đoạn nhận biết hợp với video ngắn, mạng xã hội. Minh họa: Gửi mã ưu đãi cho khách đã mua lần trước."
+    },
+    {
+      "id": "C3-13",
+      "chuong": 3,
+      "chu_de": "Xuất khẩu",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Doanh nghiệp xuất khẩu nhỏ có thể dùng sàn B2B và Trade Point để tìm bạn hàng mà không cần mở văn phòng ở nước ngoài.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Marketing điện tử có phạm vi toàn cầu",
+        "Sàn B2B, Trade Point hỗ trợ quảng bá và tìm đối tác"
+      ],
+      "vi_du": "Doanh nghiệp gốm chào hàng trên Alibaba",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Marketing điện tử có phạm vi toàn cầu. Sàn B2B, Trade Point hỗ trợ quảng bá và tìm đối tác. Minh họa: Doanh nghiệp gốm chào hàng trên Alibaba."
+    },
+    {
+      "id": "C3-14",
+      "chuong": 3,
+      "chu_de": "Đánh giá chiến dịch",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Công ty P chạy Flash Sale, truy cập tăng gấp 3 nhưng web lỗi và khách phàn nàn quảng cáo sai. Chiến dịch vẫn thành công vì truy cập tăng.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Truy cập chỉ cho thấy đã kéo được khách",
+        "Khách không mua được và mất niềm tin nên mục tiêu không đạt"
+      ],
+      "vi_du": "Phải nhìn cả đơn hàng, phản hồi và uy tín",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Truy cập chỉ cho thấy đã kéo được khách. Khách không mua được và mất niềm tin nên mục tiêu không đạt. Minh họa: Phải nhìn cả đơn hàng, phản hồi và uy tín."
+    },
+    {
+      "id": "C3-15",
+      "chuong": 3,
+      "chu_de": "Chọn kênh",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Shop đặc sản Quy Nhơn có khách chính 22-30 tuổi, đã có người biết quay dựng video nhưng chưa có TikTok. Mở kênh TikTok là hợp lý.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Khách hàng mục tiêu có mặt trên kênh này",
+        "Sản phẩm dễ quay hấp dẫn và shop đủ nhân lực"
+      ],
+      "vi_du": "Quay cảnh làm mực rim rồi gắn link về gian hàng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Khách hàng mục tiêu có mặt trên kênh này. Sản phẩm dễ quay hấp dẫn và shop đủ nhân lực. Minh họa: Quay cảnh làm mực rim rồi gắn link về gian hàng."
+    },
+    {
+      "id": "C3-16",
+      "chuong": 3,
+      "chu_de": "Đọc số liệu",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Trong 3 tháng, lượt truy cập website tăng từ 8.000 lên 24.000 nhưng đơn hàng vẫn quanh 160. Việc cần ưu tiên là tăng thêm tiền quảng cáo.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đã có nhiều người vào nhưng không mua",
+        "Cần sửa website, giá, đánh giá, thanh toán trước khi kéo thêm khách"
+      ],
+      "vi_du": "Hiện phí giao sớm và thêm nhận xét của khách",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Đã có nhiều người vào nhưng không mua. Cần sửa website, giá, đánh giá, thanh toán trước khi kéo thêm khách. Minh họa: Hiện phí giao sớm và thêm nhận xét của khách."
+    },
+    {
+      "id": "C3-17",
+      "chuong": 3,
+      "chu_de": "Chọn kênh",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Một shop có 2 nhân viên, tin nhắn đang trả lời chậm. Shop nên mở cùng lúc 5 kênh mới để bao phủ khách hàng.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Kênh mới phải tương xứng với nhân lực",
+        "Trả lời chậm trên nhiều kênh làm giảm uy tín"
+      ],
+      "vi_du": "Nên sửa khâu trả lời trước, rồi mở từng kênh một",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Kênh mới phải tương xứng với nhân lực. Trả lời chậm trên nhiều kênh làm giảm uy tín. Minh họa: Nên sửa khâu trả lời trước, rồi mở từng kênh một."
+    },
+    {
+      "id": "C3-18",
+      "chuong": 3,
+      "chu_de": "7C",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Nhiều khách bỏ giỏ hàng vì đến bước cuối mới thấy phí giao cao. Website này đang yếu ở yếu tố Commerce.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Commerce gồm giỏ hàng, thanh toán, giao nhận, đổi trả",
+        "Phí hiện muộn làm việc mua kém thuận tiện"
+      ],
+      "vi_du": "Hiện phí giao dự kiến ngay ở trang sản phẩm",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Commerce gồm giỏ hàng, thanh toán, giao nhận, đổi trả. Phí hiện muộn làm việc mua kém thuận tiện. Minh họa: Hiện phí giao dự kiến ngay ở trang sản phẩm."
+    },
+    {
+      "id": "C3-19",
+      "chuong": 3,
+      "chu_de": "Mục tiêu",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Mục tiêu \"trong 30 ngày tăng 20% lượt tiếp cận trên Facebook\" dễ đánh giá hơn mục tiêu \"bán được nhiều hơn\".",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Có con số, thời hạn và kênh cụ thể",
+        "Mục tiêu chung chung không biết khi nào đạt"
+      ],
+      "vi_du": "Hết 30 ngày chỉ cần so số liệu trước và sau",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Có con số, thời hạn và kênh cụ thể. Mục tiêu chung chung không biết khi nào đạt. Minh họa: Hết 30 ngày chỉ cần so số liệu trước và sau."
+    },
+    {
+      "id": "C3-20",
+      "chuong": 3,
+      "chu_de": "Chọn kênh",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Công ty bán máy đóng gói công nghiệp cho nhà máy nên chọn video nhảy theo xu hướng trên TikTok làm kênh chính vì TikTok đông người dùng.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Khách là doanh nghiệp, cần thông số, báo giá, tư vấn",
+        "Đông người dùng không có nghĩa là đúng khách hàng mục tiêu"
+      ],
+      "vi_du": "Nên ưu tiên website, tìm kiếm Google và sàn B2B",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Khách là doanh nghiệp, cần thông số, báo giá, tư vấn. Đông người dùng không có nghĩa là đúng khách hàng mục tiêu. Minh họa: Nên ưu tiên website, tìm kiếm Google và sàn B2B."
+    },
+    {
+      "id": "C4-01",
+      "chuong": 4,
+      "chu_de": "Mạng xã hội",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Bán hàng qua mạng xã hội còn được gọi là Social Commerce.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Dùng nền tảng mạng xã hội để giới thiệu, tư vấn, bán và chăm sóc khách",
+        "Các nền tảng phổ biến là Facebook, TikTok, Zalo, Instagram"
+      ],
+      "vi_du": "Livestream bán hàng trên TikTok",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Dùng nền tảng mạng xã hội để giới thiệu, tư vấn, bán và chăm sóc khách. Các nền tảng phổ biến là Facebook, TikTok, Zalo, Instagram. Minh họa: Livestream bán hàng trên TikTok."
+    },
+    {
+      "id": "C4-02",
+      "chuong": 4,
+      "chu_de": "ERP",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "ERP là phần mềm hỗ trợ và tự động hóa hoạt động nghiệp vụ của toàn doanh nghiệp.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Tên đầy đủ là Enterprise Resource Planning",
+        "Nhằm nâng cao hiệu quả quản lý toàn diện"
+      ],
+      "vi_du": "Một hệ thống quản lý cả kho, nhân sự và tài chính",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Tên đầy đủ là Enterprise Resource Planning. Nhằm nâng cao hiệu quả quản lý toàn diện. Minh họa: Một hệ thống quản lý cả kho, nhân sự và tài chính."
+    },
+    {
+      "id": "C4-03",
+      "chuong": 4,
+      "chu_de": "CRM",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "CRM là hệ thống quản lý chuỗi cung ứng.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "CRM là quản trị quan hệ khách hàng",
+        "Quản lý chuỗi cung ứng là SCM"
+      ],
+      "vi_du": "HubSpot là CRM, SAP SCM là phần mềm chuỗi cung ứng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. CRM là quản trị quan hệ khách hàng. Quản lý chuỗi cung ứng là SCM. Minh họa: HubSpot là CRM, SAP SCM là phần mềm chuỗi cung ứng."
+    },
+    {
+      "id": "C4-04",
+      "chuong": 4,
+      "chu_de": "CRM",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Bước đầu tiên khi triển khai CRM là lựa chọn giải pháp phần mềm.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Bước 1 là xây dựng chiến lược",
+        "Sau đó là lựa chọn giải pháp, triển khai, bảo trì và nâng cấp"
+      ],
+      "vi_du": "Phải biết muốn giữ nhóm khách nào rồi mới chọn phần mềm",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Bước 1 là xây dựng chiến lược. Sau đó là lựa chọn giải pháp, triển khai, bảo trì và nâng cấp. Minh họa: Phải biết muốn giữ nhóm khách nào rồi mới chọn phần mềm."
+    },
+    {
+      "id": "C4-05",
+      "chuong": 4,
+      "chu_de": "Website",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "So với bán trên sàn, website riêng giúp doanh nghiệp chủ động hơn về dữ liệu khách hàng.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Doanh nghiệp tự thu thập và quản lý dữ liệu",
+        "Đổi lại phải đầu tư xây dựng và vận hành"
+      ],
+      "vi_du": "Biết khách nào mua lại để gửi ưu đãi riêng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Doanh nghiệp tự thu thập và quản lý dữ liệu. Đổi lại phải đầu tư xây dựng và vận hành. Minh họa: Biết khách nào mua lại để gửi ưu đãi riêng."
+    },
+    {
+      "id": "C4-06",
+      "chuong": 4,
+      "chu_de": "Sàn TMĐT",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Ưu điểm của sàn TMĐT là có sẵn khách hàng, nhưng doanh nghiệp phải chịu cạnh tranh cao và mất phí.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Nhiều người bán cùng một nơi nên khách dễ so giá",
+        "Sàn thu phí người bán"
+      ],
+      "vi_du": "Cùng một ốp điện thoại có hàng trăm gian hàng bán",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Nhiều người bán cùng một nơi nên khách dễ so giá. Sàn thu phí người bán. Minh họa: Cùng một ốp điện thoại có hàng trăm gian hàng bán."
+    },
+    {
+      "id": "C4-07",
+      "chuong": 4,
+      "chu_de": "Mạng xã hội",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Bán hàng qua mạng xã hội có chi phí tiếp cận thấp nên không có rủi ro đáng kể.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Vế đầu đúng: chi phí tiếp cận thấp",
+        "Vế sau sai: phụ thuộc nền tảng, dễ bị khóa tài khoản, khó kiểm soát thông tin giả"
+      ],
+      "vi_du": "Fanpage bị khóa là mất kênh liên lạc với khách",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Vế đầu đúng: chi phí tiếp cận thấp. Vế sau sai: phụ thuộc nền tảng, dễ bị khóa tài khoản, khó kiểm soát thông tin giả. Minh họa: Fanpage bị khóa là mất kênh liên lạc với khách."
+    },
+    {
+      "id": "C4-08",
+      "chuong": 4,
+      "chu_de": "CRM",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Doanh nghiệp mua phần mềm CRM tức là đã có quản trị quan hệ khách hàng hiệu quả.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "CRM là hoạt động, chiến lược hướng đến khách hàng",
+        "Phần mềm chỉ là công cụ hỗ trợ"
+      ],
+      "vi_du": "Có phần mềm mà không chăm sóc khách thì khách vẫn bỏ đi",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. CRM là hoạt động, chiến lược hướng đến khách hàng. Phần mềm chỉ là công cụ hỗ trợ. Minh họa: Có phần mềm mà không chăm sóc khách thì khách vẫn bỏ đi."
+    },
+    {
+      "id": "C4-09",
+      "chuong": 4,
+      "chu_de": "SCM",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "e-SCM hỗ trợ cả hoạt động marketing vì giúp đưa đúng hàng đến đúng nơi, đúng lúc.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "e-SCM giải quyết cả đầu vào lẫn đầu ra",
+        "Hỗ trợ marketing mix, nhất là khâu phân phối"
+      ],
+      "vi_du": "Chạy khuyến mãi mà kho hết hàng thì quảng cáo thành vô ích",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. e-SCM giải quyết cả đầu vào lẫn đầu ra. Hỗ trợ marketing mix, nhất là khâu phân phối. Minh họa: Chạy khuyến mãi mà kho hết hàng thì quảng cáo thành vô ích."
+    },
+    {
+      "id": "C4-10",
+      "chuong": 4,
+      "chu_de": "SCM",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Hoạt động chủ yếu ở phần hạ lưu của chuỗi cung ứng là mua nguyên liệu từ nhà cung cấp.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Mua nguyên liệu thuộc thượng lưu",
+        "Hạ lưu gồm phân phối, lưu kho, vận tải, dịch vụ sau bán"
+      ],
+      "vi_du": "Giao hàng cho khách là hoạt động hạ lưu",
+      "can_cu": null,
+      "nguon": "giao_trinh",
+      "giai_thich_mau": "Sai. Mua nguyên liệu thuộc thượng lưu. Hạ lưu gồm phân phối, lưu kho, vận tải, dịch vụ sau bán. Minh họa: Giao hàng cho khách là hoạt động hạ lưu."
+    },
+    {
+      "id": "C4-11",
+      "chuong": 4,
+      "chu_de": "Website",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Máy chủ yếu có thể làm mất doanh thu dù chương trình khuyến mãi rất hấp dẫn.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Website cần máy chủ đủ mạnh khi lượng truy cập cao",
+        "Web chậm hoặc sập thì khách không đặt được hàng"
+      ],
+      "vi_du": "Website của Công ty P quá tải trong Flash Sale",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Website cần máy chủ đủ mạnh khi lượng truy cập cao. Web chậm hoặc sập thì khách không đặt được hàng. Minh họa: Website của Công ty P quá tải trong Flash Sale."
+    },
+    {
+      "id": "C4-12",
+      "chuong": 4,
+      "chu_de": "ERP",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "ERP, CRM và SCM là ba hệ thống tách biệt nên doanh nghiệp chỉ được chọn một.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Có thể dùng ERP tích hợp sẵn CRM và SCM",
+        "Hoặc kết hợp ERP với CRM, SCM chuyên sâu"
+      ],
+      "vi_du": "Đơn hàng từ CRM chuyển sang SCM để giao, ERP ghi doanh thu",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Có thể dùng ERP tích hợp sẵn CRM và SCM. Hoặc kết hợp ERP với CRM, SCM chuyên sâu. Minh họa: Đơn hàng từ CRM chuyển sang SCM để giao, ERP ghi doanh thu."
+    },
+    {
+      "id": "C4-13",
+      "chuong": 4,
+      "chu_de": "Ứng dụng di động",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Bán hàng qua ứng dụng riêng giúp cá nhân hóa trải nghiệm nhưng tốn chi phí phát triển.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Ưu điểm là cá nhân hóa, tiện lợi",
+        "Hạn chế là chi phí phát triển ứng dụng"
+      ],
+      "vi_du": "Chuỗi cà phê lớn có ứng dụng tích điểm",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Ưu điểm là cá nhân hóa, tiện lợi. Hạn chế là chi phí phát triển ứng dụng. Minh họa: Chuỗi cà phê lớn có ứng dụng tích điểm."
+    },
+    {
+      "id": "C4-14",
+      "chuong": 4,
+      "chu_de": "Sàn TMĐT",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Một shop chỉ bán trên một sàn. Khi gian hàng bị khóa 2 tuần, shop mất toàn bộ doanh thu. Nguyên nhân sâu xa là phụ thuộc vào một kênh duy nhất.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Shop không kiểm soát được quy định của sàn",
+        "Cần có thêm kênh riêng như website, Zalo để giữ khách"
+      ],
+      "vi_du": "Shop có danh sách khách trên Zalo vẫn bán được khi sàn khóa",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Shop không kiểm soát được quy định của sàn. Cần có thêm kênh riêng như website, Zalo để giữ khách. Minh họa: Shop có danh sách khách trên Zalo vẫn bán được khi sàn khóa."
+    },
+    {
+      "id": "C4-15",
+      "chuong": 4,
+      "chu_de": "Ứng dụng di động",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Tiệm bánh mới mở, vốn ít, chưa có khách quen. Lựa chọn ưu tiên nên là đầu tư ứng dụng di động riêng.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Ứng dụng tốn chi phí, khách mới ít người chịu tải",
+        "Nên bắt đầu bằng mạng xã hội hoặc sàn"
+      ],
+      "vi_du": "Mở fanpage và gian hàng giao đồ ăn trước",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Ứng dụng tốn chi phí, khách mới ít người chịu tải. Nên bắt đầu bằng mạng xã hội hoặc sàn. Minh họa: Mở fanpage và gian hàng giao đồ ăn trước."
+    },
+    {
+      "id": "C4-16",
+      "chuong": 4,
+      "chu_de": "Tích hợp hệ thống",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Website báo còn hàng nhưng khi khách đặt thì kho đã hết. Doanh nghiệp nên kết nối website với hệ thống quản lý tồn kho.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Các website lớn có phần mềm nối với hệ thống tồn kho, đơn hàng, kế toán",
+        "Dữ liệu cập nhật cùng lúc sẽ tránh bán quá số lượng"
+      ],
+      "vi_du": "Bán một đôi giày thì tồn kho trên web tự trừ một",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Các website lớn có phần mềm nối với hệ thống tồn kho, đơn hàng, kế toán. Dữ liệu cập nhật cùng lúc sẽ tránh bán quá số lượng. Minh họa: Bán một đôi giày thì tồn kho trên web tự trừ một."
+    },
+    {
+      "id": "C4-17",
+      "chuong": 4,
+      "chu_de": "CRM",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Siêu thị dựa vào lịch sử mua để gửi ưu đãi sinh nhật cho từng khách. Đây là ứng dụng của SCM.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đây là CRM vì dùng dữ liệu để chăm sóc khách hàng",
+        "SCM quản lý dòng nguyên liệu, hàng hóa, thông tin trong chuỗi cung ứng"
+      ],
+      "vi_du": "SCM sẽ lo việc quà tặng có kịp về kho hay không",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Đây là CRM vì dùng dữ liệu để chăm sóc khách hàng. SCM quản lý dòng nguyên liệu, hàng hóa, thông tin trong chuỗi cung ứng. Minh họa: SCM sẽ lo việc quà tặng có kịp về kho hay không."
+    },
+    {
+      "id": "C4-18",
+      "chuong": 4,
+      "chu_de": "CRM",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Công ty mua phần mềm CRM đắt tiền nhưng nhân viên không nhập dữ liệu khách hàng. Dự án vẫn sẽ hiệu quả vì công nghệ hiện đại.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Triển khai CRM cần sự thống nhất và quyết tâm thay đổi trong nội bộ",
+        "Không có dữ liệu thì phần mềm không phân tích được gì"
+      ],
+      "vi_du": "Cần đào tạo và giao trách nhiệm nhập dữ liệu cho nhân viên bán hàng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Triển khai CRM cần sự thống nhất và quyết tâm thay đổi trong nội bộ. Không có dữ liệu thì phần mềm không phân tích được gì. Minh họa: Cần đào tạo và giao trách nhiệm nhập dữ liệu cho nhân viên bán hàng."
+    },
+    {
+      "id": "C4-19",
+      "chuong": 4,
+      "chu_de": "SCM",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Nhà máy dùng một hệ thống để theo dõi nguyên liệu từ nhà cung cấp, tồn kho và tiến độ giao hàng. Đây là ứng dụng của e-SCM.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "e-SCM bao gồm cung cấp, mua sắm trực tuyến, quản lý kho, e-logistics",
+        "Theo dõi được cả đầu vào lẫn đầu ra"
+      ],
+      "vi_du": "Biết lô vải về trễ để đổi lịch may",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. e-SCM bao gồm cung cấp, mua sắm trực tuyến, quản lý kho, e-logistics. Theo dõi được cả đầu vào lẫn đầu ra. Minh họa: Biết lô vải về trễ để đổi lịch may."
+    },
+    {
+      "id": "C4-20",
+      "chuong": 4,
+      "chu_de": "Đa kênh",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Shop đang bán tốt trên Shopee vừa làm xong website. Shop nên đóng ngay gian hàng Shopee vì website thay thế được hoàn toàn.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Sàn mang lại lượng khách lớn, website mới chưa có người biết",
+        "Hai kênh bổ sung cho nhau"
+      ],
+      "vi_du": "Dùng Shopee để có khách mới, website để giữ khách quen",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Sàn mang lại lượng khách lớn, website mới chưa có người biết. Hai kênh bổ sung cho nhau. Minh họa: Dùng Shopee để có khách mới, website để giữ khách quen."
+    },
+    {
+      "id": "C5-01",
+      "chuong": 5,
+      "chu_de": "Kế hoạch an ninh",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Kế hoạch an ninh TMĐT gồm 4 giai đoạn: đánh giá, lên kế hoạch, thực thi, giám sát.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Đánh giá tài sản và mối đe dọa trước",
+        "Giám sát là giai đoạn cuối để điều chỉnh"
+      ],
+      "vi_du": "Rà xem dữ liệu khách hàng đang nằm ở đâu là việc của giai đoạn đánh giá",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Đánh giá tài sản và mối đe dọa trước. Giám sát là giai đoạn cuối để điều chỉnh. Minh họa: Rà xem dữ liệu khách hàng đang nằm ở đâu là việc của giai đoạn đánh giá."
+    },
+    {
+      "id": "C5-02",
+      "chuong": 5,
+      "chu_de": "Tấn công",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Sniffer là chương trình theo dõi, nghe trộm thông tin di chuyển trên mạng.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Còn gọi là kẻ trộm trên mạng",
+        "Xem lén thư điện tử là một dạng của hành vi này"
+      ],
+      "vi_du": "Dùng wifi công cộng không mã hóa dễ bị nghe trộm",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Còn gọi là kẻ trộm trên mạng. Xem lén thư điện tử là một dạng của hành vi này. Minh họa: Dùng wifi công cộng không mã hóa dễ bị nghe trộm."
+    },
+    {
+      "id": "C5-03",
+      "chuong": 5,
+      "chu_de": "Mã hóa",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Mã hóa bí mật (đối xứng) dùng hai khóa khác nhau.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Mã hóa bí mật chỉ dùng một khóa cho cả mã hóa và giải mã",
+        "Hai khóa là mã hóa công cộng"
+      ],
+      "vi_du": "Giống một chiếc chìa vừa khóa vừa mở cửa",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Mã hóa bí mật chỉ dùng một khóa cho cả mã hóa và giải mã. Hai khóa là mã hóa công cộng. Minh họa: Giống một chiếc chìa vừa khóa vừa mở cửa."
+    },
+    {
+      "id": "C5-04",
+      "chuong": 5,
+      "chu_de": "Mật khẩu",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Theo bài giảng, mật khẩu đủ mạnh cần tối thiểu 6 ký tự.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Tối thiểu 8 ký tự",
+        "Kết hợp chữ hoa, chữ thường, chữ số và biểu tượng"
+      ],
+      "vi_du": "NguyenVanA dễ đoán dù dài hơn 8 ký tự vì thiếu số và biểu tượng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Tối thiểu 8 ký tự. Kết hợp chữ hoa, chữ thường, chữ số và biểu tượng. Minh họa: NguyenVanA dễ đoán dù dài hơn 8 ký tự vì thiếu số và biểu tượng."
+    },
+    {
+      "id": "C5-05",
+      "chuong": 5,
+      "chu_de": "Tổng quan",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Doanh nghiệp phải cân nhắc giữa an ninh và tiện dụng vì hai yếu tố này thường đối lập nhau.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Biện pháp càng chặt thì sử dụng càng phức tạp",
+        "Mục tiêu là tìm trạng thái cân bằng hợp lý"
+      ],
+      "vi_du": "Bắt nhập OTP cho mọi thao tác thì an toàn nhưng khách thấy phiền",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Biện pháp càng chặt thì sử dụng càng phức tạp. Mục tiêu là tìm trạng thái cân bằng hợp lý. Minh họa: Bắt nhập OTP cho mọi thao tác thì an toàn nhưng khách thấy phiền."
+    },
+    {
+      "id": "C5-06",
+      "chuong": 5,
+      "chu_de": "Mã độc",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Trojan nguy hiểm vì nó tự nhân bản nhanh hơn virus.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Trojan không tự nhân bản",
+        "Nguy hiểm ở chỗ núp kín để đánh cắp mật khẩu, số thẻ"
+      ],
+      "vi_du": "Phần mềm lạ cài kèm chương trình ghi bàn phím",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Trojan không tự nhân bản. Nguy hiểm ở chỗ núp kín để đánh cắp mật khẩu, số thẻ. Minh họa: Phần mềm lạ cài kèm chương trình ghi bàn phím."
+    },
+    {
+      "id": "C5-07",
+      "chuong": 5,
+      "chu_de": "Tấn công",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Tấn công từ chối dịch vụ vẫn gây thiệt hại lớn dù không lấy cắp dữ liệu.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Làm website quá tải, khách không truy cập được",
+        "Mất doanh số và uy tín trong thời gian ngừng"
+      ],
+      "vi_du": "Web bán vé sập đúng giờ mở bán",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Làm website quá tải, khách không truy cập được. Mất doanh số và uy tín trong thời gian ngừng. Minh họa: Web bán vé sập đúng giờ mở bán."
+    },
+    {
+      "id": "C5-08",
+      "chuong": 5,
+      "chu_de": "Mã hóa",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Mã hóa thông tin giúp website bảo đảm được cả tính riêng tư và tính ích lợi.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Mã hóa đáp ứng 4 khía cạnh: toàn vẹn, chống phủ định, xác thực, tin cậy",
+        "Riêng tư và ích lợi không nằm trong 4 khía cạnh đó"
+      ],
+      "vi_du": "Dữ liệu đã mã hóa nhưng web sập thì vẫn không đạt tính ích lợi",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Mã hóa đáp ứng 4 khía cạnh: toàn vẹn, chống phủ định, xác thực, tin cậy. Riêng tư và ích lợi không nằm trong 4 khía cạnh đó. Minh họa: Dữ liệu đã mã hóa nhưng web sập thì vẫn không đạt tính ích lợi."
+    },
+    {
+      "id": "C5-09",
+      "chuong": 5,
+      "chu_de": "Giải pháp",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Tường lửa chỉ cần kiểm soát dữ liệu đi vào vì dữ liệu đi ra không gây rủi ro.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Mọi luồng thông tin ra và vào đều phải qua tường lửa",
+        "Dữ liệu đi ra có thể là dữ liệu bị đánh cắp"
+      ],
+      "vi_du": "Mã độc trong máy âm thầm gửi danh sách khách ra ngoài",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Mọi luồng thông tin ra và vào đều phải qua tường lửa. Dữ liệu đi ra có thể là dữ liệu bị đánh cắp. Minh họa: Mã độc trong máy âm thầm gửi danh sách khách ra ngoài."
+    },
+    {
+      "id": "C5-10",
+      "chuong": 5,
+      "chu_de": "Khía cạnh an toàn",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Tính toàn vẹn bị vi phạm khi thông tin bị sửa, còn tính tin cậy bị vi phạm khi người không có quyền đọc được thông tin.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Toàn vẹn liên quan đến nội dung không bị thay đổi",
+        "Tin cậy liên quan đến việc truy cập dữ liệu có giá trị"
+      ],
+      "vi_du": "Sửa số tài khoản là mất toàn vẹn, đọc trộm số thẻ là mất tin cậy",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Toàn vẹn liên quan đến nội dung không bị thay đổi. Tin cậy liên quan đến việc truy cập dữ liệu có giá trị. Minh họa: Sửa số tài khoản là mất toàn vẹn, đọc trộm số thẻ là mất tin cậy."
+    },
+    {
+      "id": "C5-11",
+      "chuong": 5,
+      "chu_de": "Giải pháp",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "VPN giữ được bí mật thông tin dù vẫn truyền trên mạng Internet công cộng.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "VPN dùng thuật mã khóa",
+        "Có quản lý quyền truy cập để xác định danh tính"
+      ],
+      "vi_du": "Nhân viên công tác xa kết nối về hệ thống công ty",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. VPN dùng thuật mã khóa. Có quản lý quyền truy cập để xác định danh tính. Minh họa: Nhân viên công tác xa kết nối về hệ thống công ty."
+    },
+    {
+      "id": "C5-12",
+      "chuong": 5,
+      "chu_de": "Khía cạnh an toàn",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Chống phủ định nhằm bảo đảm website hoạt động đúng chức năng như mong đợi.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đó là tính ích lợi",
+        "Chống phủ định là các bên không chối bỏ được giao dịch đã thực hiện"
+      ],
+      "vi_du": "Khách đã đặt hàng rồi nói \"tôi không đặt\" là phủ định giao dịch",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Đó là tính ích lợi. Chống phủ định là các bên không chối bỏ được giao dịch đã thực hiện. Minh họa: Khách đã đặt hàng rồi nói \"tôi không đặt\" là phủ định giao dịch."
+    },
+    {
+      "id": "C5-13",
+      "chuong": 5,
+      "chu_de": "Tổng quan",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Giảm rủi ro TMĐT không chỉ là việc của công nghệ mà còn cần thủ tục, chính sách và luật pháp.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Đây là quá trình phức tạp, nhiều yếu tố",
+        "Con người và quy trình thường là điểm yếu"
+      ],
+      "vi_du": "Hệ thống tốt nhưng nhân viên đưa mật khẩu cho người lạ",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Đây là quá trình phức tạp, nhiều yếu tố. Con người và quy trình thường là điểm yếu. Minh họa: Hệ thống tốt nhưng nhân viên đưa mật khẩu cho người lạ."
+    },
+    {
+      "id": "C5-14",
+      "chuong": 5,
+      "chu_de": "Tấn công",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Đúng giờ khuyến mãi, website nhận hàng triệu truy cập ảo rồi ngừng hoạt động, dữ liệu khách không bị lấy. Đây là tấn công từ chối dịch vụ.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Dấu hiệu là giao thông vô ích làm quá tải",
+        "Mục đích là làm ngừng phục vụ"
+      ],
+      "vi_du": "Giải pháp là lọc lưu lượng và chuẩn bị máy chủ dự phòng",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Dấu hiệu là giao thông vô ích làm quá tải. Mục đích là làm ngừng phục vụ. Minh họa: Giải pháp là lọc lưu lượng và chuẩn bị máy chủ dự phòng."
+    },
+    {
+      "id": "C5-15",
+      "chuong": 5,
+      "chu_de": "Tấn công",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Chị Lan nhận email giả danh ngân hàng, bấm link và nhập số thẻ vào trang web giả. Rủi ro này là sniffer.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đây là lừa đảo giả mạo (phishing)",
+        "Sniffer là nghe trộm dữ liệu trên đường truyền, không cần nạn nhân tự khai"
+      ],
+      "vi_du": "Cần kiểm tra địa chỉ trang web và không nhập thẻ qua link lạ",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Đây là lừa đảo giả mạo (phishing). Sniffer là nghe trộm dữ liệu trên đường truyền, không cần nạn nhân tự khai. Minh họa: Cần kiểm tra địa chỉ trang web và không nhập thẻ qua link lạ."
+    },
+    {
+      "id": "C5-16",
+      "chuong": 5,
+      "chu_de": "Tấn công",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Nhân viên đã nghỉ việc vẫn đăng nhập được và tải danh sách khách hàng. Nguyên nhân chính là virus.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đây là rủi ro từ bên trong và lỗi quản lý quyền truy cập",
+        "Công ty phải thu hồi tài khoản khi nhân viên nghỉ"
+      ],
+      "vi_du": "Chính sách an ninh phải ghi rõ ai được truy cập và ai cấp quyền",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Đây là rủi ro từ bên trong và lỗi quản lý quyền truy cập. Công ty phải thu hồi tài khoản khi nhân viên nghỉ. Minh họa: Chính sách an ninh phải ghi rõ ai được truy cập và ai cấp quyền."
+    },
+    {
+      "id": "C5-17",
+      "chuong": 5,
+      "chu_de": "Mã hóa",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Lan gửi hợp đồng mật cho Nam theo cách phong bì số. Lan phải mã hóa khóa bí mật bằng khóa công khai của chính Lan.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Phải dùng khóa công khai của Nam, tức người nhận",
+        "Chỉ Nam có khóa riêng tương ứng để mở"
+      ],
+      "vi_du": "Nếu dùng khóa của Lan thì Nam không mở được",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Phải dùng khóa công khai của Nam, tức người nhận. Chỉ Nam có khóa riêng tương ứng để mở. Minh họa: Nếu dùng khóa của Lan thì Nam không mở được."
+    },
+    {
+      "id": "C5-18",
+      "chuong": 5,
+      "chu_de": "Khía cạnh an toàn",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Kẻ gian xâm nhập và đổi số tài khoản nhận tiền trên lệnh chuyển khoản. Khía cạnh an toàn bị vi phạm rõ nhất là tính toàn vẹn.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Nội dung thông tin đã bị thay đổi trái phép",
+        "Tiền bị chuyển đến tài khoản khác"
+      ],
+      "vi_du": "Chữ ký số giúp phát hiện việc sửa đổi này",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Nội dung thông tin đã bị thay đổi trái phép. Tiền bị chuyển đến tài khoản khác. Minh họa: Chữ ký số giúp phát hiện việc sửa đổi này."
+    },
+    {
+      "id": "C5-19",
+      "chuong": 5,
+      "chu_de": "Tin tặc",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Sàn TMĐT thuê chuyên gia thử xâm nhập hệ thống để tìm lỗ hổng rồi vá lại. Người này đóng vai trò hacker mũ trắng.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Mũ trắng giúp phát hiện và sửa kẽ hở",
+        "Mũ đen mới tấn công với mục đích xấu"
+      ],
+      "vi_du": "Công ty C nên kiểm thử như vậy định kỳ cho hệ thống thanh toán",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Mũ trắng giúp phát hiện và sửa kẽ hở. Mũ đen mới tấn công với mục đích xấu. Minh họa: Công ty C nên kiểm thử như vậy định kỳ cho hệ thống thanh toán."
+    },
+    {
+      "id": "C5-20",
+      "chuong": 5,
+      "chu_de": "Giải pháp",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Sau khi cài tường lửa và phần mềm diệt virus, công ty quyết định không cần đào tạo nhân viên về an ninh mạng. Quyết định này hợp lý.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "An ninh nguồn nhân lực là một giải pháp cần có",
+        "Phần mềm không ngăn được nhân viên tự đưa mật khẩu cho kẻ lừa đảo"
+      ],
+      "vi_du": "Tập huấn cách nhận biết email lạ và đổi mật khẩu định kỳ",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. An ninh nguồn nhân lực là một giải pháp cần có. Phần mềm không ngăn được nhân viên tự đưa mật khẩu cho kẻ lừa đảo. Minh họa: Tập huấn cách nhận biết email lạ và đổi mật khẩu định kỳ."
+    },
+    {
+      "id": "C6-01",
+      "chuong": 6,
+      "chu_de": "Hiệu lực",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Luật Thương mại điện tử 2025 có hiệu lực từ ngày 01/7/2026.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Luật số 122/2025/QH15 thông qua ngày 10/12/2025",
+        "Hiệu lực thi hành từ 01/7/2026"
+      ],
+      "vi_du": "Tình huống tháng 7/2026 của QNU Market đã áp dụng luật này",
+      "can_cu": "Điều 40 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Luật số 122/2025/QH15 thông qua ngày 10/12/2025. Hiệu lực thi hành từ 01/7/2026. Căn cứ: Điều 40 Luật Thương mại điện tử 2025. Minh họa: Tình huống tháng 7/2026 của QNU Market đã áp dụng luật này."
+    },
+    {
+      "id": "C6-02",
+      "chuong": 6,
+      "chu_de": "Phân loại",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Luật Thương mại điện tử 2025 chia nền tảng TMĐT thành 4 loại.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Kinh doanh trực tiếp, trung gian",
+        "Mạng xã hội hoạt động TMĐT, nền tảng tích hợp"
+      ],
+      "vi_du": "Sàn cho người khác mở gian hàng là nền tảng trung gian",
+      "can_cu": "Điều 3 khoản 2 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Kinh doanh trực tiếp, trung gian. Mạng xã hội hoạt động TMĐT, nền tảng tích hợp. Căn cứ: Điều 3 khoản 2 Luật Thương mại điện tử 2025. Minh họa: Sàn cho người khác mở gian hàng là nền tảng trung gian."
+    },
+    {
+      "id": "C6-03",
+      "chuong": 6,
+      "chu_de": "Cấu trúc luật",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Luật Thương mại điện tử 2025 gồm 8 chương, 55 điều.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Luật gồm 7 chương, 41 điều",
+        "8 chương, 55 điều là của dự thảo Luật Giao dịch điện tử 2005"
+      ],
+      "vi_du": "Hai cặp số này đều có trong slide nên dễ nhầm",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Luật gồm 7 chương, 41 điều. 8 chương, 55 điều là của dự thảo Luật Giao dịch điện tử 2005. Minh họa: Hai cặp số này đều có trong slide nên dễ nhầm."
+    },
+    {
+      "id": "C6-04",
+      "chuong": 6,
+      "chu_de": "Phạm vi",
+      "muc_do": "nhan_biet",
+      "nhan_dinh": "Luật Thương mại điện tử 2025 không áp dụng với cá nhân nước ngoài.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Áp dụng với tổ chức, cá nhân trong nước và nước ngoài",
+        "Điều kiện là tham gia hoạt động TMĐT tại Việt Nam"
+      ],
+      "vi_du": "Người bán nước ngoài trên nền tảng hoạt động tại Việt Nam",
+      "can_cu": "Điều 2 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Áp dụng với tổ chức, cá nhân trong nước và nước ngoài. Điều kiện là tham gia hoạt động TMĐT tại Việt Nam. Căn cứ: Điều 2 Luật Thương mại điện tử 2025. Minh họa: Người bán nước ngoài trên nền tảng hoạt động tại Việt Nam."
+    },
+    {
+      "id": "C6-05",
+      "chuong": 6,
+      "chu_de": "Bản chất luật",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Luật về giao dịch điện tử tạo niềm tin vì công nhận giao dịch điện tử có tính pháp lý như giao dịch bằng giấy.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Công nhận giá trị pháp lý là bản chất của luật",
+        "Tác dụng: khuyến khích tham gia và làm cơ sở giải quyết tranh chấp"
+      ],
+      "vi_du": "Khách yên tâm mua gói dịch vụ online vì hợp đồng được bảo vệ",
+      "can_cu": null,
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Công nhận giá trị pháp lý là bản chất của luật. Tác dụng: khuyến khích tham gia và làm cơ sở giải quyết tranh chấp. Minh họa: Khách yên tâm mua gói dịch vụ online vì hợp đồng được bảo vệ."
+    },
+    {
+      "id": "C6-06",
+      "chuong": 6,
+      "chu_de": "Hành vi bị cấm",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Người không trực tiếp bán hàng giả nhưng tạo điều kiện cho người khác bán trên nền tảng cũng vi phạm.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Luật cấm cả kinh doanh và tạo điều kiện cho người khác kinh doanh",
+        "Áp dụng với hàng giả, hàng không rõ nguồn gốc"
+      ],
+      "vi_du": "Biết gian hàng bán hàng giả mà vẫn hỗ trợ hiển thị",
+      "can_cu": "Điều 6 khoản 2 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Luật cấm cả kinh doanh và tạo điều kiện cho người khác kinh doanh. Áp dụng với hàng giả, hàng không rõ nguồn gốc. Căn cứ: Điều 6 khoản 2 Luật Thương mại điện tử 2025. Minh họa: Biết gian hàng bán hàng giả mà vẫn hỗ trợ hiển thị."
+    },
+    {
+      "id": "C6-07",
+      "chuong": 6,
+      "chu_de": "Trách nhiệm nền tảng",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Vì chỉ kết nối người mua với người bán, nền tảng trung gian không có nghĩa vụ kiểm duyệt nội dung hàng hóa.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Phải kiểm duyệt thông tin trước khi cho hiển thị",
+        "Phải gỡ bỏ, xử lý kịp thời khi có phản ánh vi phạm"
+      ],
+      "vi_du": "Sàn phải chặn mô tả hàng không rõ nguồn gốc",
+      "can_cu": "Điều 15 khoản 1 điểm c, Điều 17 khoản 1 điểm đ Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Phải kiểm duyệt thông tin trước khi cho hiển thị. Phải gỡ bỏ, xử lý kịp thời khi có phản ánh vi phạm. Căn cứ: Điều 15 khoản 1 điểm c, Điều 17 khoản 1 điểm đ Luật Thương mại điện tử 2025. Minh họa: Sàn phải chặn mô tả hàng không rõ nguồn gốc."
+    },
+    {
+      "id": "C6-08",
+      "chuong": 6,
+      "chu_de": "Thông báo, đăng ký",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Nền tảng kinh doanh trực tiếp có đặt hàng và nền tảng trung gian đều phải làm cùng một thủ tục đăng ký.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Kinh doanh trực tiếp có đặt hàng: thông báo",
+        "Trung gian, mạng xã hội hoạt động TMĐT, tích hợp: đăng ký"
+      ],
+      "vi_du": "Tiệm bánh tự bán trên web thì thông báo, sàn nhiều người bán thì đăng ký",
+      "can_cu": "Điều 14 khoản 1, 2 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Kinh doanh trực tiếp có đặt hàng: thông báo. Trung gian, mạng xã hội hoạt động TMĐT, tích hợp: đăng ký. Căn cứ: Điều 14 khoản 1, 2 Luật Thương mại điện tử 2025. Minh họa: Tiệm bánh tự bán trên web thì thông báo, sàn nhiều người bán thì đăng ký."
+    },
+    {
+      "id": "C6-09",
+      "chuong": 6,
+      "chu_de": "Livestream",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Thời gian lưu dữ liệu phiên livestream và dữ liệu hợp đồng trên sàn trung gian đều là ít nhất 01 năm.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Livestream: ít nhất 01 năm",
+        "Hợp đồng trên sàn trung gian có đặt hàng: ít nhất 03 năm"
+      ],
+      "vi_du": "Khách khiếu nại đơn hàng sau 2 năm thì sàn vẫn phải còn dữ liệu hợp đồng",
+      "can_cu": "Điều 22 khoản 7, Điều 17 khoản 2 điểm i Luật Thương mại điện tử 2025",
+      "nguon": "luat",
+      "giai_thich_mau": "Sai. Livestream: ít nhất 01 năm. Hợp đồng trên sàn trung gian có đặt hàng: ít nhất 03 năm. Căn cứ: Điều 22 khoản 7, Điều 17 khoản 2 điểm i Luật Thương mại điện tử 2025. Minh họa: Khách khiếu nại đơn hàng sau 2 năm thì sàn vẫn phải còn dữ liệu hợp đồng."
+    },
+    {
+      "id": "C6-10",
+      "chuong": 6,
+      "chu_de": "Minh bạch",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Nền tảng dùng thuật toán để ưu tiên hiển thị hàng hóa phải công khai tiêu chí lựa chọn chính.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Đây là trách nhiệm của chủ quản nền tảng",
+        "Giúp người bán và người mua hiểu vì sao hàng được đẩy lên hoặc bị hạn chế"
+      ],
+      "vi_du": "Sàn nêu rõ quảng cáo trả phí và đánh giá ảnh hưởng đến thứ hạng",
+      "can_cu": "Điều 15 khoản 1 điểm đ Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Đây là trách nhiệm của chủ quản nền tảng. Giúp người bán và người mua hiểu vì sao hàng được đẩy lên hoặc bị hạn chế. Căn cứ: Điều 15 khoản 1 điểm đ Luật Thương mại điện tử 2025. Minh họa: Sàn nêu rõ quảng cáo trả phí và đánh giá ảnh hưởng đến thứ hạng."
+    },
+    {
+      "id": "C6-11",
+      "chuong": 6,
+      "chu_de": "Chế tài",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Tổ chức vi phạm Luật TMĐT chỉ cần nộp phạt hành chính là hết trách nhiệm.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Còn có thể bị gỡ nội dung, khóa tài khoản, buộc khắc phục, bồi thường",
+        "Có dấu hiệu tội phạm thì xem xét xử lý hình sự"
+      ],
+      "vi_du": "Bán kem kém chất lượng vừa bị phạt vừa phải bồi thường khách",
+      "can_cu": "Điều 39 khoản 1 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Còn có thể bị gỡ nội dung, khóa tài khoản, buộc khắc phục, bồi thường. Có dấu hiệu tội phạm thì xem xét xử lý hình sự. Căn cứ: Điều 39 khoản 1 Luật Thương mại điện tử 2025. Minh họa: Bán kem kém chất lượng vừa bị phạt vừa phải bồi thường khách."
+    },
+    {
+      "id": "C6-12",
+      "chuong": 6,
+      "chu_de": "Tranh chấp",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Các bên có thể thương lượng hoặc hòa giải trước khi đưa tranh chấp TMĐT ra trọng tài hay tòa án.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Luật cho phép thương lượng, hòa giải, trọng tài thương mại, tòa án",
+        "Thương lượng thường nhanh và ít tốn kém nhất"
+      ],
+      "vi_du": "Công ty X và khách Y tự thỏa thuận giảm phí",
+      "can_cu": "Điều 5 khoản 6 Luật Thương mại điện tử 2025",
+      "nguon": "luat",
+      "giai_thich_mau": "Đúng. Luật cho phép thương lượng, hòa giải, trọng tài thương mại, tòa án. Thương lượng thường nhanh và ít tốn kém nhất. Căn cứ: Điều 5 khoản 6 Luật Thương mại điện tử 2025. Minh họa: Công ty X và khách Y tự thỏa thuận giảm phí."
+    },
+    {
+      "id": "C6-13",
+      "chuong": 6,
+      "chu_de": "Công khai thông tin",
+      "muc_do": "thong_hieu",
+      "nhan_dinh": "Nền tảng TMĐT phải công khai chính sách bảo mật và cách giải quyết khiếu nại ở vị trí dễ thấy, bằng tiếng Việt.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Bốn nội dung: chủ quản, bảo mật, quyền và nghĩa vụ, cách giải quyết khiếu nại",
+        "Phải dễ hiểu, không gây nhầm lẫn"
+      ],
+      "vi_du": "Mục chính sách đặt ở chân trang và trang tài khoản",
+      "can_cu": "Điều 11 khoản 1, 2 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Bốn nội dung: chủ quản, bảo mật, quyền và nghĩa vụ, cách giải quyết khiếu nại. Phải dễ hiểu, không gây nhầm lẫn. Căn cứ: Điều 11 khoản 1, 2 Luật Thương mại điện tử 2025. Minh họa: Mục chính sách đặt ở chân trang và trang tài khoản."
+    },
+    {
+      "id": "C6-14",
+      "chuong": 6,
+      "chu_de": "Livestream",
+      "muc_do": "van_dung",
+      "nhan_dinh": "KOL Lan Anh nói trên livestream rằng kem \"trị nám tận gốc\" dù chưa kiểm tra giấy tờ. Lan Anh không phải chịu trách nhiệm vì chỉ được thuê giới thiệu.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Người trực tiếp xuất hiện để livestream là người livestream bán hàng",
+        "Không được cung cấp thông tin gian dối, phải từ chối khi thiếu giấy tờ"
+      ],
+      "vi_du": "Tình huống QNU Market",
+      "can_cu": "Điều 3 khoản 11, Điều 24 khoản 3, 4 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Người trực tiếp xuất hiện để livestream là người livestream bán hàng. Không được cung cấp thông tin gian dối, phải từ chối khi thiếu giấy tờ. Căn cứ: Điều 3 khoản 11, Điều 24 khoản 3, 4 Luật Thương mại điện tử 2025. Minh họa: Tình huống QNU Market."
+    },
+    {
+      "id": "C6-15",
+      "chuong": 6,
+      "chu_de": "Tiếp thị liên kết",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Bạn Hoàng đăng mã HOANG10 trên Facebook và hưởng 8% hoa hồng mỗi đơn. Hoàng là người tiếp thị liên kết trong TMĐT.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Giới thiệu hàng hóa qua mã giới thiệu trên nền tảng số",
+        "Phải cung cấp danh tính và gỡ liên kết hàng vi phạm"
+      ],
+      "vi_du": "Không cần là người bán mới có trách nhiệm",
+      "can_cu": "Điều 3 khoản 14, Điều 26 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Giới thiệu hàng hóa qua mã giới thiệu trên nền tảng số. Phải cung cấp danh tính và gỡ liên kết hàng vi phạm. Căn cứ: Điều 3 khoản 14, Điều 26 Luật Thương mại điện tử 2025. Minh họa: Không cần là người bán mới có trách nhiệm."
+    },
+    {
+      "id": "C6-16",
+      "chuong": 6,
+      "chu_de": "Trách nhiệm nền tảng",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Sàn nhận 120 phản ánh về một loại kem nhưng để bán thêm 300 đơn trong lúc chờ xử lý. Cách làm này phù hợp vì sàn không phải người bán.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Phải kiểm tra, gỡ bỏ, xử lý kịp thời khi nhận phản ánh",
+        "Có thể phải bồi thường hoặc liên đới bồi thường"
+      ],
+      "vi_du": "Sàn nên tạm ẩn sản phẩm ngay rồi xác minh",
+      "can_cu": "Điều 15 khoản 1 điểm c, Điều 17 khoản 2 điểm k Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Phải kiểm tra, gỡ bỏ, xử lý kịp thời khi nhận phản ánh. Có thể phải bồi thường hoặc liên đới bồi thường. Căn cứ: Điều 15 khoản 1 điểm c, Điều 17 khoản 2 điểm k Luật Thương mại điện tử 2025. Minh họa: Sàn nên tạm ẩn sản phẩm ngay rồi xác minh."
+    },
+    {
+      "id": "C6-17",
+      "chuong": 6,
+      "chu_de": "Phân loại",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Công ty M lập website có giỏ hàng để tự bán mỹ phẩm của mình. Website này là nền tảng TMĐT trung gian.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Đây là nền tảng kinh doanh trực tiếp vì công ty tự bán",
+        "Trung gian là cho tổ chức, cá nhân khác mở tài khoản để bán"
+      ],
+      "vi_du": "Nếu M cho shop khác mở gian hàng thì mới thành trung gian",
+      "can_cu": "Điều 3 khoản 3, 4 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Sai. Đây là nền tảng kinh doanh trực tiếp vì công ty tự bán. Trung gian là cho tổ chức, cá nhân khác mở tài khoản để bán. Căn cứ: Điều 3 khoản 3, 4 Luật Thương mại điện tử 2025. Minh họa: Nếu M cho shop khác mở gian hàng thì mới thành trung gian."
+    },
+    {
+      "id": "C6-18",
+      "chuong": 6,
+      "chu_de": "Người bán",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Một shop trên sàn có chức năng đặt hàng dùng tài khoản ngân hàng của em gái để nhận tiền bán hàng. Việc này phù hợp vì là người nhà.",
+      "dap_an": "Sai",
+      "y_chinh": [
+        "Người bán chỉ được dùng tài khoản thanh toán của chính mình trên nền tảng",
+        "Quan hệ gia đình không phải ngoại lệ được luật nêu"
+      ],
+      "vi_du": "Shop cần đăng ký tài khoản đứng tên mình",
+      "can_cu": "Điều 21 khoản 2 điểm b Luật Thương mại điện tử 2025",
+      "nguon": "luat",
+      "giai_thich_mau": "Sai. Người bán chỉ được dùng tài khoản thanh toán của chính mình trên nền tảng. Quan hệ gia đình không phải ngoại lệ được luật nêu. Căn cứ: Điều 21 khoản 2 điểm b Luật Thương mại điện tử 2025. Minh họa: Shop cần đăng ký tài khoản đứng tên mình."
+    },
+    {
+      "id": "C6-19",
+      "chuong": 6,
+      "chu_de": "Livestream",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Người bán không đưa giấy tờ chứng minh chất lượng sản phẩm, nên chị Mai từ chối livestream. Chị Mai làm đúng luật.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Người bán phải cung cấp giấy tờ trước khi livestream",
+        "Người livestream phải từ chối hợp tác khi giấy tờ không đầy đủ"
+      ],
+      "vi_du": "Lan Anh trong tình huống QNU Market đáng lẽ phải làm như vậy",
+      "can_cu": "Điều 23 khoản 1, Điều 24 khoản 3 Luật Thương mại điện tử 2025",
+      "nguon": "slide",
+      "giai_thich_mau": "Đúng. Người bán phải cung cấp giấy tờ trước khi livestream. Người livestream phải từ chối hợp tác khi giấy tờ không đầy đủ. Căn cứ: Điều 23 khoản 1, Điều 24 khoản 3 Luật Thương mại điện tử 2025. Minh họa: Lan Anh trong tình huống QNU Market đáng lẽ phải làm như vậy."
+    },
+    {
+      "id": "C6-20",
+      "chuong": 6,
+      "chu_de": "Trách nhiệm nền tảng",
+      "muc_do": "van_dung",
+      "nhan_dinh": "Cơ quan nhà nước có thẩm quyền yêu cầu khóa một gian hàng. Sàn trung gian có chức năng đặt hàng khóa ngay mà không báo trước 05 ngày. Sàn làm đúng luật.",
+      "dap_an": "Đúng",
+      "y_chinh": [
+        "Phải tạm ngừng, chấm dứt ngay khi nhận yêu cầu của cơ quan có thẩm quyền",
+        "Quy định báo trước ít nhất 05 ngày loại trừ trường hợp này"
+      ],
+      "vi_du": "Nếu sàn tự khóa vì lý do khác thì phải báo trước 05 ngày",
+      "can_cu": "Điều 17 khoản 2 điểm e, g Luật Thương mại điện tử 2025",
+      "nguon": "luat",
+      "giai_thich_mau": "Đúng. Phải tạm ngừng, chấm dứt ngay khi nhận yêu cầu của cơ quan có thẩm quyền. Quy định báo trước ít nhất 05 ngày loại trừ trường hợp này. Căn cứ: Điều 17 khoản 2 điểm e, g Luật Thương mại điện tử 2025. Minh họa: Nếu sàn tự khóa vì lý do khác thì phải báo trước 05 ngày."
+    }
+  ],
+  "de_thi_thu": [
+    {
+      "so_de": 1,
+      "cau": [
+        "C1-01",
+        "C3-03",
+        "C1-06",
+        "C2-10",
+        "C4-11",
+        "C5-06",
+        "C6-05",
+        "C3-17",
+        "C4-14",
+        "C6-19"
+      ]
+    },
+    {
+      "so_de": 2,
+      "cau": [
+        "C3-04",
+        "C3-01",
+        "C2-12",
+        "C4-05",
+        "C5-11",
+        "C6-11",
+        "C1-16",
+        "C2-20",
+        "C5-16",
+        "C6-18"
+      ]
+    },
+    {
+      "so_de": 3,
+      "cau": [
+        "C4-04",
+        "C5-03",
+        "C1-11",
+        "C2-09",
+        "C2-05",
+        "C3-10",
+        "C3-05",
+        "C1-15",
+        "C4-19",
+        "C6-17"
+      ]
+    },
+    {
+      "so_de": 4,
+      "cau": [
+        "C1-03",
+        "C1-02",
+        "C2-13",
+        "C4-07",
+        "C6-13",
+        "C6-10",
+        "C3-18",
+        "C3-15",
+        "C4-16",
+        "C5-17"
+      ]
+    },
+    {
+      "so_de": 5,
+      "cau": [
+        "C4-01",
+        "C5-02",
+        "C1-07",
+        "C1-12",
+        "C2-08",
+        "C5-08",
+        "C6-09",
+        "C2-19",
+        "C3-16",
+        "C4-15"
+      ]
+    },
+    {
+      "so_de": 6,
+      "cau": [
+        "C2-02",
+        "C4-03",
+        "C1-09",
+        "C3-09",
+        "C4-10",
+        "C5-05",
+        "C2-15",
+        "C3-20",
+        "C6-16",
+        "C6-15"
+      ]
+    },
+    {
+      "so_de": 7,
+      "cau": [
+        "C4-02",
+        "C6-02",
+        "C1-08",
+        "C2-07",
+        "C3-08",
+        "C5-10",
+        "C6-07",
+        "C1-19",
+        "C4-20",
+        "C5-15"
+      ]
+    },
+    {
+      "so_de": 8,
+      "cau": [
+        "C2-03",
+        "C2-04",
+        "C3-06",
+        "C3-07",
+        "C4-06",
+        "C4-08",
+        "C1-17",
+        "C5-19",
+        "C5-18",
+        "C6-20"
+      ]
+    },
+    {
+      "so_de": 9,
+      "cau": [
+        "C1-04",
+        "C6-04",
+        "C2-06",
+        "C3-11",
+        "C4-12",
+        "C5-12",
+        "C6-08",
+        "C1-20",
+        "C4-18",
+        "C5-14"
+      ]
+    },
+    {
+      "so_de": 10,
+      "cau": [
+        "C5-01",
+        "C6-03",
+        "C3-12",
+        "C4-13",
+        "C5-09",
+        "C6-06",
+        "C1-14",
+        "C2-16",
+        "C2-17",
+        "C3-19"
+      ]
+    },
+    {
+      "so_de": 11,
+      "cau": [
+        "C2-01",
+        "C6-01",
+        "C1-13",
+        "C1-05",
+        "C2-11",
+        "C4-09",
+        "C5-07",
+        "C3-14",
+        "C5-20",
+        "C6-14"
+      ]
+    },
+    {
+      "so_de": 12,
+      "cau": [
+        "C3-02",
+        "C5-04",
+        "C1-10",
+        "C3-13",
+        "C5-13",
+        "C6-12",
+        "C1-18",
+        "C2-14",
+        "C2-18",
+        "C4-17"
+      ]
+    }
+  ]
+}
